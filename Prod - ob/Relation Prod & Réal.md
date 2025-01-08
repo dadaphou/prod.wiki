@@ -1,0 +1,1 @@
+- Communiquer ce dont on a besoin parce que la prod ne peut s'ajuster si l'on ne lui dit pas nos problèmes

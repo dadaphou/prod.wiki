@@ -1,0 +1,12 @@
+- En prep
+	- contact avec agent de casting
+	- contact avec les acteurs
+	- vérification des dépouillements
+	- Lors d'un gros tournage
+		- répétitions, 
+		- réunions CCM
+		- rencontre de figuration
+- En tournage
+	- fait la feuille de service (du lendemain)
+	- faire l'accueil des gens
+	- À COMPLÉTÉ
