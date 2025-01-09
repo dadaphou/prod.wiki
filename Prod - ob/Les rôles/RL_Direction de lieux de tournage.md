@@ -11,3 +11,8 @@
 
 Directeur de lieux
 - son chef est le DA, il présente ses lieux au DA.
+
+## La visite technique
+([[LX_Les visites techniques]])
+##### Qu'est-ce qu'on regarde lorsqu'on arrive dans un lieux lors d'une visite technique
+- S'assurer que l'on puisse avoir le lieux de tournage pour le prélight (direction de lieux)

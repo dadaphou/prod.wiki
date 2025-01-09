@@ -8,3 +8,8 @@
     
     - Fournit des équipements et des assurances pour les projets étudiants.
     - Offre une formation pour apprendre à gérer les aspects techniques et logistiques.
+
+## La visite technique
+([[LX_Les visites techniques]])
+##### Qu'est-ce qu'on regarde lorsqu'on arrive dans un lieux lors d'une visite technique
+- Le temps nécessaire pour installer l'équipement (pré-call, prélight) (production et assistante à la réalisation)

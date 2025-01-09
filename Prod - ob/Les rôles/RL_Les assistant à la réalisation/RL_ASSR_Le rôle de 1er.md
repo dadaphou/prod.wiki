@@ -1,3 +1,4 @@
+
 ## Géneral
 - En charge de la préparation 
 	- calendrier de prep
@@ -58,3 +59,8 @@
 #### Premiers préparatifs pour les assistants
 - Numérotation des scènes : important pour la planification et la gestion des séquences.
 - Dépouillement : analyse de chaque scène pour identifier les besoins en accessoires, décors, costumes, maquillage, technique, et figuration.
+
+## La visite technique
+([[LX_Les visites techniques]])
+##### Qu'est-ce qu'on regarde lorsqu'on arrive dans un lieux lors d'une visite technique
+- Le temps nécessaire pour installer l'équipement (pré-call, prélight) (production et assistante à la réalisation)
